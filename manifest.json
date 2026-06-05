@@ -2,7 +2,7 @@
   "name": "太阳系 · 深空探索",
   "short_name": "太阳系3D",
   "description": "交互式太阳系模拟 · 黑洞 · 半人马座 · 深空漫游",
-  "start_url": "/solar-system.html",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000011",
